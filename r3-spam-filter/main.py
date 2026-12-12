@@ -49,9 +49,11 @@ def query_words(text, dictionary):
 
 
 def distance(train, query, query_size):
+    train_count = len(train)
+    known_count = len(query)
     i = j = 0
-    result = len(train) + query_size
-    while i < len(train) and j < len(query):
+    result = train_count + query_size
+    while i < train_count and j < known_count:
         a, b = train[i], query[j]
         if a < b:
             i += 1
@@ -169,10 +171,14 @@ def solve(source, output, args):
         if diagnostics is not None:
             diagnostics["query_words_ms"] += perf_counter_ns() - start
             start = perf_counter_ns()
-        candidates = [
-            (distance(indices, query, size), number, label)
-            for number, indices, label in training
-        ]
+        candidates = []
+        previous = None
+        previous_distance = 0
+        for number, indices, label in training:
+            if indices != previous:
+                previous = indices
+                previous_distance = distance(indices, query, size)
+            candidates.append((previous_distance, number, label))
         if diagnostics is not None:
             diagnostics["distances_ms"] += perf_counter_ns() - start
             for _ in range(args.repeat):

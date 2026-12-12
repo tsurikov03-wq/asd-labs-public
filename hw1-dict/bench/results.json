@@ -1,0 +1,3141 @@
+{
+  "python": "3.14.0",
+  "seed": 61483,
+  "warmups": 3,
+  "runs": 7,
+  "cutoff_ms": 2500.0,
+  "rows": [
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 1000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 3.514025,
+          "find_ms": 2.0804,
+          "total_ms": 5.594425,
+          "batch_ms": 22.3777
+        },
+        {
+          "insert_ms": 2.599425,
+          "find_ms": 1.851125,
+          "total_ms": 4.45055,
+          "batch_ms": 17.8022
+        },
+        {
+          "insert_ms": 2.5068,
+          "find_ms": 1.91535,
+          "total_ms": 4.42215,
+          "batch_ms": 17.6886
+        },
+        {
+          "insert_ms": 3.04175,
+          "find_ms": 2.653175,
+          "total_ms": 5.694925,
+          "batch_ms": 22.7797
+        },
+        {
+          "insert_ms": 2.843575,
+          "find_ms": 1.936175,
+          "total_ms": 4.77975,
+          "batch_ms": 19.119
+        },
+        {
+          "insert_ms": 2.545475,
+          "find_ms": 1.97355,
+          "total_ms": 4.519025,
+          "batch_ms": 18.0761
+        },
+        {
+          "insert_ms": 2.72125,
+          "find_ms": 1.8953,
+          "total_ms": 4.61655,
+          "batch_ms": 18.4662
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 1000,
+      "repeats_per_sample": 8,
+      "samples": [
+        {
+          "insert_ms": 1.0606875,
+          "find_ms": 0.8889375,
+          "total_ms": 1.949625,
+          "batch_ms": 15.597
+        },
+        {
+          "insert_ms": 1.162325,
+          "find_ms": 0.9492375,
+          "total_ms": 2.1115625,
+          "batch_ms": 16.8925
+        },
+        {
+          "insert_ms": 1.084475,
+          "find_ms": 0.9521875,
+          "total_ms": 2.0366625,
+          "batch_ms": 16.2933
+        },
+        {
+          "insert_ms": 1.093325,
+          "find_ms": 0.9299875,
+          "total_ms": 2.0233125,
+          "batch_ms": 16.1865
+        },
+        {
+          "insert_ms": 1.7423875,
+          "find_ms": 1.239425,
+          "total_ms": 2.9818125,
+          "batch_ms": 23.8545
+        },
+        {
+          "insert_ms": 1.0845375,
+          "find_ms": 0.8821875,
+          "total_ms": 1.966725,
+          "batch_ms": 15.7338
+        },
+        {
+          "insert_ms": 1.119225,
+          "find_ms": 0.8953125,
+          "total_ms": 2.0145375,
+          "batch_ms": 16.1163
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 1000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 4.758875,
+          "find_ms": 0.736375,
+          "total_ms": 5.49525,
+          "batch_ms": 21.981
+        },
+        {
+          "insert_ms": 4.88205,
+          "find_ms": 0.78395,
+          "total_ms": 5.666,
+          "batch_ms": 22.664
+        },
+        {
+          "insert_ms": 4.57575,
+          "find_ms": 0.73955,
+          "total_ms": 5.3153,
+          "batch_ms": 21.2612
+        },
+        {
+          "insert_ms": 5.062725,
+          "find_ms": 0.931075,
+          "total_ms": 5.9938,
+          "batch_ms": 23.9752
+        },
+        {
+          "insert_ms": 4.74505,
+          "find_ms": 0.680675,
+          "total_ms": 5.425725,
+          "batch_ms": 21.7029
+        },
+        {
+          "insert_ms": 5.37865,
+          "find_ms": 0.820575,
+          "total_ms": 6.199225,
+          "batch_ms": 24.7969
+        },
+        {
+          "insert_ms": 5.71815,
+          "find_ms": 0.813975,
+          "total_ms": 6.532125,
+          "batch_ms": 26.1285
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 1000,
+      "repeats_per_sample": 8,
+      "samples": [
+        {
+          "insert_ms": 2.7741625,
+          "find_ms": 2.2487125,
+          "total_ms": 5.022875,
+          "batch_ms": 40.183
+        },
+        {
+          "insert_ms": 2.21575,
+          "find_ms": 1.7650375,
+          "total_ms": 3.9807875,
+          "batch_ms": 31.8463
+        },
+        {
+          "insert_ms": 2.4727125,
+          "find_ms": 2.054675,
+          "total_ms": 4.5273875,
+          "batch_ms": 36.2191
+        },
+        {
+          "insert_ms": 2.307225,
+          "find_ms": 1.7647125,
+          "total_ms": 4.0719375,
+          "batch_ms": 32.5755
+        },
+        {
+          "insert_ms": 2.2978,
+          "find_ms": 1.703075,
+          "total_ms": 4.000875,
+          "batch_ms": 32.007
+        },
+        {
+          "insert_ms": 2.585575,
+          "find_ms": 2.010225,
+          "total_ms": 4.5958,
+          "batch_ms": 36.7664
+        },
+        {
+          "insert_ms": 2.414175,
+          "find_ms": 1.8164,
+          "total_ms": 4.230575,
+          "batch_ms": 33.8446
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 1000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 38.9691,
+          "find_ms": 37.5684,
+          "total_ms": 76.5375,
+          "batch_ms": 76.5375
+        },
+        {
+          "insert_ms": 41.1786,
+          "find_ms": 41.1432,
+          "total_ms": 82.3218,
+          "batch_ms": 82.3218
+        },
+        {
+          "insert_ms": 43.1555,
+          "find_ms": 40.6196,
+          "total_ms": 83.7751,
+          "batch_ms": 83.7751
+        },
+        {
+          "insert_ms": 38.2759,
+          "find_ms": 38.6131,
+          "total_ms": 76.889,
+          "batch_ms": 76.889
+        },
+        {
+          "insert_ms": 39.5008,
+          "find_ms": 37.6946,
+          "total_ms": 77.1954,
+          "batch_ms": 77.1954
+        },
+        {
+          "insert_ms": 43.2108,
+          "find_ms": 44.0785,
+          "total_ms": 87.2893,
+          "batch_ms": 87.2893
+        },
+        {
+          "insert_ms": 41.1237,
+          "find_ms": 39.0657,
+          "total_ms": 80.1894,
+          "batch_ms": 80.1894
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 1000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 5.810625,
+          "find_ms": 0.709225,
+          "total_ms": 6.51985,
+          "batch_ms": 26.0794
+        },
+        {
+          "insert_ms": 5.0166,
+          "find_ms": 0.787175,
+          "total_ms": 5.803775,
+          "batch_ms": 23.2151
+        },
+        {
+          "insert_ms": 6.199575,
+          "find_ms": 1.148,
+          "total_ms": 7.347575,
+          "batch_ms": 29.3903
+        },
+        {
+          "insert_ms": 5.372625,
+          "find_ms": 0.700075,
+          "total_ms": 6.0727,
+          "batch_ms": 24.2908
+        },
+        {
+          "insert_ms": 4.8477,
+          "find_ms": 0.681725,
+          "total_ms": 5.529425,
+          "batch_ms": 22.1177
+        },
+        {
+          "insert_ms": 5.385225,
+          "find_ms": 1.15935,
+          "total_ms": 6.544575,
+          "batch_ms": 26.1783
+        },
+        {
+          "insert_ms": 4.843625,
+          "find_ms": 0.66055,
+          "total_ms": 5.504175,
+          "batch_ms": 22.0167
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 1000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 49.1448,
+          "find_ms": 37.6984,
+          "total_ms": 86.8432,
+          "batch_ms": 86.8432
+        },
+        {
+          "insert_ms": 44.1724,
+          "find_ms": 40.3971,
+          "total_ms": 84.5695,
+          "batch_ms": 84.5695
+        },
+        {
+          "insert_ms": 49.0026,
+          "find_ms": 38.5805,
+          "total_ms": 87.5831,
+          "batch_ms": 87.5831
+        },
+        {
+          "insert_ms": 44.6746,
+          "find_ms": 37.2972,
+          "total_ms": 81.9718,
+          "batch_ms": 81.9718
+        },
+        {
+          "insert_ms": 40.1842,
+          "find_ms": 37.6206,
+          "total_ms": 77.8048,
+          "batch_ms": 77.8048
+        },
+        {
+          "insert_ms": 40.4667,
+          "find_ms": 36.323,
+          "total_ms": 76.7897,
+          "batch_ms": 76.7897
+        },
+        {
+          "insert_ms": 40.4939,
+          "find_ms": 38.0482,
+          "total_ms": 78.5421,
+          "batch_ms": 78.5421
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 1000,
+      "repeats_per_sample": 16,
+      "samples": [
+        {
+          "insert_ms": 1.0664875,
+          "find_ms": 0.95573125,
+          "total_ms": 2.02221875,
+          "batch_ms": 32.3555
+        },
+        {
+          "insert_ms": 1.04285625,
+          "find_ms": 0.9189125,
+          "total_ms": 1.96176875,
+          "batch_ms": 31.3883
+        },
+        {
+          "insert_ms": 1.178875,
+          "find_ms": 1.04435,
+          "total_ms": 2.223225,
+          "batch_ms": 35.5716
+        },
+        {
+          "insert_ms": 1.09198125,
+          "find_ms": 0.9623625,
+          "total_ms": 2.05434375,
+          "batch_ms": 32.8695
+        },
+        {
+          "insert_ms": 1.16680625,
+          "find_ms": 1.18709375,
+          "total_ms": 2.3539,
+          "batch_ms": 37.6624
+        },
+        {
+          "insert_ms": 1.0615875,
+          "find_ms": 0.88833125,
+          "total_ms": 1.94991875,
+          "batch_ms": 31.1987
+        },
+        {
+          "insert_ms": 1.17413125,
+          "find_ms": 0.9435375,
+          "total_ms": 2.11766875,
+          "batch_ms": 33.8827
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 1000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 5.4423,
+          "find_ms": 0.7689,
+          "total_ms": 6.2112,
+          "batch_ms": 24.8448
+        },
+        {
+          "insert_ms": 4.5548,
+          "find_ms": 0.788475,
+          "total_ms": 5.343275,
+          "batch_ms": 21.3731
+        },
+        {
+          "insert_ms": 4.7133,
+          "find_ms": 0.811125,
+          "total_ms": 5.524425,
+          "batch_ms": 22.0977
+        },
+        {
+          "insert_ms": 4.640225,
+          "find_ms": 0.6726,
+          "total_ms": 5.312825,
+          "batch_ms": 21.2513
+        },
+        {
+          "insert_ms": 5.45175,
+          "find_ms": 0.793475,
+          "total_ms": 6.245225,
+          "batch_ms": 24.9809
+        },
+        {
+          "insert_ms": 4.5432,
+          "find_ms": 0.802675,
+          "total_ms": 5.345875,
+          "batch_ms": 21.3835
+        },
+        {
+          "insert_ms": 4.744325,
+          "find_ms": 0.882375,
+          "total_ms": 5.6267,
+          "batch_ms": 22.5068
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 2000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 6.0629,
+          "find_ms": 3.60155,
+          "total_ms": 9.66445,
+          "batch_ms": 38.6578
+        },
+        {
+          "insert_ms": 4.5707,
+          "find_ms": 4.123375,
+          "total_ms": 8.694075,
+          "batch_ms": 34.7763
+        },
+        {
+          "insert_ms": 5.570475,
+          "find_ms": 3.795275,
+          "total_ms": 9.36575,
+          "batch_ms": 37.463
+        },
+        {
+          "insert_ms": 5.268975,
+          "find_ms": 3.46165,
+          "total_ms": 8.730625,
+          "batch_ms": 34.9225
+        },
+        {
+          "insert_ms": 5.204725,
+          "find_ms": 5.40295,
+          "total_ms": 10.607675,
+          "batch_ms": 42.4307
+        },
+        {
+          "insert_ms": 4.845875,
+          "find_ms": 3.371275,
+          "total_ms": 8.21715,
+          "batch_ms": 32.8686
+        },
+        {
+          "insert_ms": 4.931875,
+          "find_ms": 3.450025,
+          "total_ms": 8.3819,
+          "batch_ms": 33.5276
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 2000,
+      "repeats_per_sample": 8,
+      "samples": [
+        {
+          "insert_ms": 2.5004125,
+          "find_ms": 1.97205,
+          "total_ms": 4.4724625,
+          "batch_ms": 35.7797
+        },
+        {
+          "insert_ms": 2.6369125,
+          "find_ms": 2.0326375,
+          "total_ms": 4.66955,
+          "batch_ms": 37.3564
+        },
+        {
+          "insert_ms": 2.308175,
+          "find_ms": 2.0776125,
+          "total_ms": 4.3857875,
+          "batch_ms": 35.0863
+        },
+        {
+          "insert_ms": 2.6956375,
+          "find_ms": 2.1344375,
+          "total_ms": 4.830075,
+          "batch_ms": 38.6406
+        },
+        {
+          "insert_ms": 2.638825,
+          "find_ms": 2.026375,
+          "total_ms": 4.6652,
+          "batch_ms": 37.3216
+        },
+        {
+          "insert_ms": 2.8529,
+          "find_ms": 2.016,
+          "total_ms": 4.8689,
+          "batch_ms": 38.9512
+        },
+        {
+          "insert_ms": 2.4342875,
+          "find_ms": 1.9118,
+          "total_ms": 4.3460875,
+          "batch_ms": 34.7687
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 2000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 11.1895,
+          "find_ms": 1.5141,
+          "total_ms": 12.7036,
+          "batch_ms": 12.7036
+        },
+        {
+          "insert_ms": 12.2564,
+          "find_ms": 5.6037,
+          "total_ms": 17.8601,
+          "batch_ms": 17.8601
+        },
+        {
+          "insert_ms": 11.5704,
+          "find_ms": 1.7981,
+          "total_ms": 13.3685,
+          "batch_ms": 13.3685
+        },
+        {
+          "insert_ms": 11.7716,
+          "find_ms": 1.9079,
+          "total_ms": 13.6795,
+          "batch_ms": 13.6795
+        },
+        {
+          "insert_ms": 13.9493,
+          "find_ms": 1.5571,
+          "total_ms": 15.5064,
+          "batch_ms": 15.5064
+        },
+        {
+          "insert_ms": 10.7897,
+          "find_ms": 1.5743,
+          "total_ms": 12.364,
+          "batch_ms": 12.364
+        },
+        {
+          "insert_ms": 10.6936,
+          "find_ms": 1.5838,
+          "total_ms": 12.2774,
+          "batch_ms": 12.2774
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 2000,
+      "repeats_per_sample": 2,
+      "samples": [
+        {
+          "insert_ms": 4.9303,
+          "find_ms": 3.8938,
+          "total_ms": 8.8241,
+          "batch_ms": 17.6482
+        },
+        {
+          "insert_ms": 4.7283,
+          "find_ms": 3.87255,
+          "total_ms": 8.60085,
+          "batch_ms": 17.2017
+        },
+        {
+          "insert_ms": 4.86315,
+          "find_ms": 3.60035,
+          "total_ms": 8.4635,
+          "batch_ms": 16.927
+        },
+        {
+          "insert_ms": 5.27,
+          "find_ms": 5.05175,
+          "total_ms": 10.32175,
+          "batch_ms": 20.6435
+        },
+        {
+          "insert_ms": 8.00055,
+          "find_ms": 4.001,
+          "total_ms": 12.00155,
+          "batch_ms": 24.0031
+        },
+        {
+          "insert_ms": 5.4657,
+          "find_ms": 3.37775,
+          "total_ms": 8.84345,
+          "batch_ms": 17.6869
+        },
+        {
+          "insert_ms": 4.94195,
+          "find_ms": 3.61475,
+          "total_ms": 8.5567,
+          "batch_ms": 17.1134
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 2000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 168.9477,
+          "find_ms": 148.7099,
+          "total_ms": 317.6576,
+          "batch_ms": 317.6576
+        },
+        {
+          "insert_ms": 159.4705,
+          "find_ms": 155.9172,
+          "total_ms": 315.3877,
+          "batch_ms": 315.3877
+        },
+        {
+          "insert_ms": 158.5039,
+          "find_ms": 146.3342,
+          "total_ms": 304.8381,
+          "batch_ms": 304.8381
+        },
+        {
+          "insert_ms": 160.1209,
+          "find_ms": 152.0984,
+          "total_ms": 312.2193,
+          "batch_ms": 312.2193
+        },
+        {
+          "insert_ms": 162.6033,
+          "find_ms": 151.658,
+          "total_ms": 314.2613,
+          "batch_ms": 314.2613
+        },
+        {
+          "insert_ms": 170.6361,
+          "find_ms": 159.8887,
+          "total_ms": 330.5248,
+          "batch_ms": 330.5248
+        },
+        {
+          "insert_ms": 188.3518,
+          "find_ms": 180.2784,
+          "total_ms": 368.6302,
+          "batch_ms": 368.6302
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 2000,
+      "repeats_per_sample": 2,
+      "samples": [
+        {
+          "insert_ms": 11.63265,
+          "find_ms": 1.83945,
+          "total_ms": 13.4721,
+          "batch_ms": 26.9442
+        },
+        {
+          "insert_ms": 12.99915,
+          "find_ms": 2.1887,
+          "total_ms": 15.18785,
+          "batch_ms": 30.3757
+        },
+        {
+          "insert_ms": 12.1798,
+          "find_ms": 1.51975,
+          "total_ms": 13.69955,
+          "batch_ms": 27.3991
+        },
+        {
+          "insert_ms": 11.9725,
+          "find_ms": 1.9414,
+          "total_ms": 13.9139,
+          "batch_ms": 27.8278
+        },
+        {
+          "insert_ms": 12.55085,
+          "find_ms": 1.7496,
+          "total_ms": 14.30045,
+          "batch_ms": 28.6009
+        },
+        {
+          "insert_ms": 11.0669,
+          "find_ms": 1.55835,
+          "total_ms": 12.62525,
+          "batch_ms": 25.2505
+        },
+        {
+          "insert_ms": 15.15975,
+          "find_ms": 1.6504,
+          "total_ms": 16.81015,
+          "batch_ms": 33.6203
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 2000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 305.0371,
+          "find_ms": 365.1154,
+          "total_ms": 670.1525,
+          "batch_ms": 670.1525
+        },
+        {
+          "insert_ms": 322.9799,
+          "find_ms": 274.2291,
+          "total_ms": 597.209,
+          "batch_ms": 597.209
+        },
+        {
+          "insert_ms": 322.9115,
+          "find_ms": 311.6424,
+          "total_ms": 634.5539,
+          "batch_ms": 634.5539
+        },
+        {
+          "insert_ms": 328.7637,
+          "find_ms": 282.3899,
+          "total_ms": 611.1536,
+          "batch_ms": 611.1536
+        },
+        {
+          "insert_ms": 333.055,
+          "find_ms": 290.404,
+          "total_ms": 623.459,
+          "batch_ms": 623.459
+        },
+        {
+          "insert_ms": 304.7476,
+          "find_ms": 313.1863,
+          "total_ms": 617.9339,
+          "batch_ms": 617.9339
+        },
+        {
+          "insert_ms": 345.3703,
+          "find_ms": 318.9628,
+          "total_ms": 664.3331,
+          "batch_ms": 664.3331
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 2000,
+      "repeats_per_sample": 4,
+      "samples": [
+        {
+          "insert_ms": 4.228275,
+          "find_ms": 3.379825,
+          "total_ms": 7.6081,
+          "batch_ms": 30.4324
+        },
+        {
+          "insert_ms": 4.389,
+          "find_ms": 3.84205,
+          "total_ms": 8.23105,
+          "batch_ms": 32.9242
+        },
+        {
+          "insert_ms": 5.72535,
+          "find_ms": 3.858025,
+          "total_ms": 9.583375,
+          "batch_ms": 38.3335
+        },
+        {
+          "insert_ms": 4.205275,
+          "find_ms": 3.494875,
+          "total_ms": 7.70015,
+          "batch_ms": 30.8006
+        },
+        {
+          "insert_ms": 5.09075,
+          "find_ms": 3.075,
+          "total_ms": 8.16575,
+          "batch_ms": 32.663
+        },
+        {
+          "insert_ms": 4.960225,
+          "find_ms": 3.380525,
+          "total_ms": 8.34075,
+          "batch_ms": 33.363
+        },
+        {
+          "insert_ms": 4.18605,
+          "find_ms": 3.557525,
+          "total_ms": 7.743575,
+          "batch_ms": 30.9743
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 2000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 18.941,
+          "find_ms": 4.4559,
+          "total_ms": 23.3969,
+          "batch_ms": 23.3969
+        },
+        {
+          "insert_ms": 20.6083,
+          "find_ms": 3.1466,
+          "total_ms": 23.7549,
+          "batch_ms": 23.7549
+        },
+        {
+          "insert_ms": 18.323,
+          "find_ms": 3.1549,
+          "total_ms": 21.4779,
+          "batch_ms": 21.4779
+        },
+        {
+          "insert_ms": 16.8613,
+          "find_ms": 4.0642,
+          "total_ms": 20.9255,
+          "batch_ms": 20.9255
+        },
+        {
+          "insert_ms": 14.8857,
+          "find_ms": 1.761,
+          "total_ms": 16.6467,
+          "batch_ms": 16.6467
+        },
+        {
+          "insert_ms": 18.1783,
+          "find_ms": 2.3972,
+          "total_ms": 20.5755,
+          "batch_ms": 20.5755
+        },
+        {
+          "insert_ms": 18.0595,
+          "find_ms": 2.9199,
+          "total_ms": 20.9794,
+          "batch_ms": 20.9794
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 18.607,
+          "find_ms": 13.6667,
+          "total_ms": 32.2737,
+          "batch_ms": 32.2737
+        },
+        {
+          "insert_ms": 16.2584,
+          "find_ms": 9.1321,
+          "total_ms": 25.3905,
+          "batch_ms": 25.3905
+        },
+        {
+          "insert_ms": 16.9108,
+          "find_ms": 12.2683,
+          "total_ms": 29.1791,
+          "batch_ms": 29.1791
+        },
+        {
+          "insert_ms": 21.8885,
+          "find_ms": 12.8473,
+          "total_ms": 34.7358,
+          "batch_ms": 34.7358
+        },
+        {
+          "insert_ms": 16.5806,
+          "find_ms": 12.6183,
+          "total_ms": 29.1989,
+          "batch_ms": 29.1989
+        },
+        {
+          "insert_ms": 17.9842,
+          "find_ms": 13.1453,
+          "total_ms": 31.1295,
+          "batch_ms": 31.1295
+        },
+        {
+          "insert_ms": 17.8008,
+          "find_ms": 13.23,
+          "total_ms": 31.0308,
+          "batch_ms": 31.0308
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 4000,
+      "repeats_per_sample": 2,
+      "samples": [
+        {
+          "insert_ms": 9.6007,
+          "find_ms": 6.9981,
+          "total_ms": 16.5988,
+          "batch_ms": 33.1976
+        },
+        {
+          "insert_ms": 10.6735,
+          "find_ms": 7.54645,
+          "total_ms": 18.21995,
+          "batch_ms": 36.4399
+        },
+        {
+          "insert_ms": 11.9918,
+          "find_ms": 7.97775,
+          "total_ms": 19.96955,
+          "batch_ms": 39.9391
+        },
+        {
+          "insert_ms": 11.2984,
+          "find_ms": 9.0374,
+          "total_ms": 20.3358,
+          "batch_ms": 40.6716
+        },
+        {
+          "insert_ms": 9.92355,
+          "find_ms": 7.97615,
+          "total_ms": 17.8997,
+          "batch_ms": 35.7994
+        },
+        {
+          "insert_ms": 11.3114,
+          "find_ms": 8.2221,
+          "total_ms": 19.5335,
+          "batch_ms": 39.067
+        },
+        {
+          "insert_ms": 9.19645,
+          "find_ms": 7.26625,
+          "total_ms": 16.4627,
+          "batch_ms": 32.9254
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 37.5939,
+          "find_ms": 7.6618,
+          "total_ms": 45.2557,
+          "batch_ms": 45.2557
+        },
+        {
+          "insert_ms": 40.3062,
+          "find_ms": 5.564,
+          "total_ms": 45.8702,
+          "batch_ms": 45.8702
+        },
+        {
+          "insert_ms": 38.7949,
+          "find_ms": 7.1335,
+          "total_ms": 45.9284,
+          "batch_ms": 45.9284
+        },
+        {
+          "insert_ms": 36.9432,
+          "find_ms": 5.5411,
+          "total_ms": 42.4843,
+          "batch_ms": 42.4843
+        },
+        {
+          "insert_ms": 38.3066,
+          "find_ms": 6.5119,
+          "total_ms": 44.8185,
+          "batch_ms": 44.8185
+        },
+        {
+          "insert_ms": 54.1372,
+          "find_ms": 8.585,
+          "total_ms": 62.7222,
+          "batch_ms": 62.7222
+        },
+        {
+          "insert_ms": 38.8692,
+          "find_ms": 7.5085,
+          "total_ms": 46.3777,
+          "batch_ms": 46.3777
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 15.9589,
+          "find_ms": 13.6339,
+          "total_ms": 29.5928,
+          "batch_ms": 29.5928
+        },
+        {
+          "insert_ms": 24.9308,
+          "find_ms": 18.8233,
+          "total_ms": 43.7541,
+          "batch_ms": 43.7541
+        },
+        {
+          "insert_ms": 19.7193,
+          "find_ms": 13.2873,
+          "total_ms": 33.0066,
+          "batch_ms": 33.0066
+        },
+        {
+          "insert_ms": 20.1926,
+          "find_ms": 12.6691,
+          "total_ms": 32.8617,
+          "batch_ms": 32.8617
+        },
+        {
+          "insert_ms": 18.9769,
+          "find_ms": 14.4635,
+          "total_ms": 33.4404,
+          "batch_ms": 33.4404
+        },
+        {
+          "insert_ms": 21.1303,
+          "find_ms": 12.4646,
+          "total_ms": 33.5949,
+          "batch_ms": 33.5949
+        },
+        {
+          "insert_ms": 18.4437,
+          "find_ms": 13.2729,
+          "total_ms": 31.7166,
+          "batch_ms": 31.7166
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 1148.5335,
+          "find_ms": 1141.1958,
+          "total_ms": 2289.7293,
+          "batch_ms": 2289.7293
+        },
+        {
+          "insert_ms": 1220.3209,
+          "find_ms": 1046.4945,
+          "total_ms": 2266.8154,
+          "batch_ms": 2266.8154
+        },
+        {
+          "insert_ms": 1139.6594,
+          "find_ms": 1055.5066,
+          "total_ms": 2195.166,
+          "batch_ms": 2195.166
+        },
+        {
+          "insert_ms": 1128.1604,
+          "find_ms": 1047.6548,
+          "total_ms": 2175.8152,
+          "batch_ms": 2175.8152
+        },
+        {
+          "insert_ms": 1111.3997,
+          "find_ms": 1012.7266,
+          "total_ms": 2124.1263,
+          "batch_ms": 2124.1263
+        },
+        {
+          "insert_ms": 1052.2703,
+          "find_ms": 955.8593,
+          "total_ms": 2008.1296,
+          "batch_ms": 2008.1296
+        },
+        {
+          "insert_ms": 1170.8837,
+          "find_ms": 1116.9102,
+          "total_ms": 2287.7939,
+          "batch_ms": 2287.7939
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 38.4317,
+          "find_ms": 6.023,
+          "total_ms": 44.4547,
+          "batch_ms": 44.4547
+        },
+        {
+          "insert_ms": 42.6891,
+          "find_ms": 5.5927,
+          "total_ms": 48.2818,
+          "batch_ms": 48.2818
+        },
+        {
+          "insert_ms": 44.7205,
+          "find_ms": 5.4666,
+          "total_ms": 50.1871,
+          "batch_ms": 50.1871
+        },
+        {
+          "insert_ms": 43.4601,
+          "find_ms": 7.4426,
+          "total_ms": 50.9027,
+          "batch_ms": 50.9027
+        },
+        {
+          "insert_ms": 41.5828,
+          "find_ms": 6.1489,
+          "total_ms": 47.7317,
+          "batch_ms": 47.7317
+        },
+        {
+          "insert_ms": 44.743,
+          "find_ms": 7.2134,
+          "total_ms": 51.9564,
+          "batch_ms": 51.9564
+        },
+        {
+          "insert_ms": 41.5628,
+          "find_ms": 7.8229,
+          "total_ms": 49.3857,
+          "batch_ms": 49.3857
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 4000,
+      "status": "cutoff"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 9.2155,
+          "find_ms": 6.7439,
+          "total_ms": 15.9594,
+          "batch_ms": 15.9594
+        },
+        {
+          "insert_ms": 9.4559,
+          "find_ms": 7.6141,
+          "total_ms": 17.07,
+          "batch_ms": 17.07
+        },
+        {
+          "insert_ms": 9.3833,
+          "find_ms": 8.0018,
+          "total_ms": 17.3851,
+          "batch_ms": 17.3851
+        },
+        {
+          "insert_ms": 10.2087,
+          "find_ms": 8.2283,
+          "total_ms": 18.437,
+          "batch_ms": 18.437
+        },
+        {
+          "insert_ms": 9.1362,
+          "find_ms": 9.562,
+          "total_ms": 18.6982,
+          "batch_ms": 18.6982
+        },
+        {
+          "insert_ms": 9.4374,
+          "find_ms": 7.556,
+          "total_ms": 16.9934,
+          "batch_ms": 16.9934
+        },
+        {
+          "insert_ms": 9.8577,
+          "find_ms": 5.2794,
+          "total_ms": 15.1371,
+          "batch_ms": 15.1371
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 4000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 34.7235,
+          "find_ms": 4.5515,
+          "total_ms": 39.275,
+          "batch_ms": 39.275
+        },
+        {
+          "insert_ms": 40.4678,
+          "find_ms": 6.5906,
+          "total_ms": 47.0584,
+          "batch_ms": 47.0584
+        },
+        {
+          "insert_ms": 40.423,
+          "find_ms": 6.2664,
+          "total_ms": 46.6894,
+          "batch_ms": 46.6894
+        },
+        {
+          "insert_ms": 37.9853,
+          "find_ms": 6.3398,
+          "total_ms": 44.3251,
+          "batch_ms": 44.3251
+        },
+        {
+          "insert_ms": 39.3795,
+          "find_ms": 7.6869,
+          "total_ms": 47.0664,
+          "batch_ms": 47.0664
+        },
+        {
+          "insert_ms": 35.0594,
+          "find_ms": 5.7426,
+          "total_ms": 40.802,
+          "batch_ms": 40.802
+        },
+        {
+          "insert_ms": 47.5277,
+          "find_ms": 5.2641,
+          "total_ms": 52.7918,
+          "batch_ms": 52.7918
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 44.2779,
+          "find_ms": 27.5473,
+          "total_ms": 71.8252,
+          "batch_ms": 71.8252
+        },
+        {
+          "insert_ms": 34.7611,
+          "find_ms": 24.9494,
+          "total_ms": 59.7105,
+          "batch_ms": 59.7105
+        },
+        {
+          "insert_ms": 33.4776,
+          "find_ms": 22.8153,
+          "total_ms": 56.2929,
+          "batch_ms": 56.2929
+        },
+        {
+          "insert_ms": 48.3405,
+          "find_ms": 29.4618,
+          "total_ms": 77.8023,
+          "batch_ms": 77.8023
+        },
+        {
+          "insert_ms": 37.9545,
+          "find_ms": 27.8328,
+          "total_ms": 65.7873,
+          "batch_ms": 65.7873
+        },
+        {
+          "insert_ms": 33.3495,
+          "find_ms": 27.2065,
+          "total_ms": 60.556,
+          "batch_ms": 60.556
+        },
+        {
+          "insert_ms": 37.6362,
+          "find_ms": 28.196,
+          "total_ms": 65.8322,
+          "batch_ms": 65.8322
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 23.9165,
+          "find_ms": 18.8049,
+          "total_ms": 42.7214,
+          "batch_ms": 42.7214
+        },
+        {
+          "insert_ms": 21.5105,
+          "find_ms": 18.159,
+          "total_ms": 39.6695,
+          "batch_ms": 39.6695
+        },
+        {
+          "insert_ms": 22.9003,
+          "find_ms": 17.4046,
+          "total_ms": 40.3049,
+          "batch_ms": 40.3049
+        },
+        {
+          "insert_ms": 23.4747,
+          "find_ms": 18.6708,
+          "total_ms": 42.1455,
+          "batch_ms": 42.1455
+        },
+        {
+          "insert_ms": 22.7212,
+          "find_ms": 22.289,
+          "total_ms": 45.0102,
+          "batch_ms": 45.0102
+        },
+        {
+          "insert_ms": 23.0306,
+          "find_ms": 20.3207,
+          "total_ms": 43.3513,
+          "batch_ms": 43.3513
+        },
+        {
+          "insert_ms": 24.8303,
+          "find_ms": 17.3206,
+          "total_ms": 42.1509,
+          "batch_ms": 42.1509
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 96.7588,
+          "find_ms": 16.2731,
+          "total_ms": 113.0319,
+          "batch_ms": 113.0319
+        },
+        {
+          "insert_ms": 100.0364,
+          "find_ms": 14.7919,
+          "total_ms": 114.8283,
+          "batch_ms": 114.8283
+        },
+        {
+          "insert_ms": 87.2652,
+          "find_ms": 13.3073,
+          "total_ms": 100.5725,
+          "batch_ms": 100.5725
+        },
+        {
+          "insert_ms": 98.0268,
+          "find_ms": 14.2394,
+          "total_ms": 112.2662,
+          "batch_ms": 112.2662
+        },
+        {
+          "insert_ms": 99.8611,
+          "find_ms": 18.0086,
+          "total_ms": 117.8697,
+          "batch_ms": 117.8697
+        },
+        {
+          "insert_ms": 88.3426,
+          "find_ms": 16.41,
+          "total_ms": 104.7526,
+          "batch_ms": 104.7526
+        },
+        {
+          "insert_ms": 80.9836,
+          "find_ms": 15.0795,
+          "total_ms": 96.0631,
+          "batch_ms": 96.0631
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 41.0682,
+          "find_ms": 32.3955,
+          "total_ms": 73.4637,
+          "batch_ms": 73.4637
+        },
+        {
+          "insert_ms": 38.4354,
+          "find_ms": 24.7936,
+          "total_ms": 63.229,
+          "batch_ms": 63.229
+        },
+        {
+          "insert_ms": 46.5592,
+          "find_ms": 27.8726,
+          "total_ms": 74.4318,
+          "batch_ms": 74.4318
+        },
+        {
+          "insert_ms": 42.6288,
+          "find_ms": 32.2095,
+          "total_ms": 74.8383,
+          "batch_ms": 74.8383
+        },
+        {
+          "insert_ms": 37.9304,
+          "find_ms": 29.0866,
+          "total_ms": 67.017,
+          "batch_ms": 67.017
+        },
+        {
+          "insert_ms": 41.9439,
+          "find_ms": 25.3132,
+          "total_ms": 67.2571,
+          "batch_ms": 67.2571
+        },
+        {
+          "insert_ms": 40.3807,
+          "find_ms": 25.9331,
+          "total_ms": 66.3138,
+          "batch_ms": 66.3138
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 8000,
+      "status": "cutoff"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 85.4989,
+          "find_ms": 12.1794,
+          "total_ms": 97.6783,
+          "batch_ms": 97.6783
+        },
+        {
+          "insert_ms": 81.9345,
+          "find_ms": 14.7244,
+          "total_ms": 96.6589,
+          "batch_ms": 96.6589
+        },
+        {
+          "insert_ms": 85.6641,
+          "find_ms": 14.9038,
+          "total_ms": 100.5679,
+          "batch_ms": 100.5679
+        },
+        {
+          "insert_ms": 89.9426,
+          "find_ms": 10.7132,
+          "total_ms": 100.6558,
+          "batch_ms": 100.6558
+        },
+        {
+          "insert_ms": 82.0262,
+          "find_ms": 12.3339,
+          "total_ms": 94.3601,
+          "batch_ms": 94.3601
+        },
+        {
+          "insert_ms": 89.1994,
+          "find_ms": 14.0152,
+          "total_ms": 103.2146,
+          "batch_ms": 103.2146
+        },
+        {
+          "insert_ms": 90.3072,
+          "find_ms": 13.1341,
+          "total_ms": 103.4413,
+          "batch_ms": 103.4413
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 8000,
+      "status": "skipped"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 22.8911,
+          "find_ms": 17.0268,
+          "total_ms": 39.9179,
+          "batch_ms": 39.9179
+        },
+        {
+          "insert_ms": 21.4033,
+          "find_ms": 18.2167,
+          "total_ms": 39.62,
+          "batch_ms": 39.62
+        },
+        {
+          "insert_ms": 22.1603,
+          "find_ms": 20.8974,
+          "total_ms": 43.0577,
+          "batch_ms": 43.0577
+        },
+        {
+          "insert_ms": 19.7829,
+          "find_ms": 23.5495,
+          "total_ms": 43.3324,
+          "batch_ms": 43.3324
+        },
+        {
+          "insert_ms": 22.4867,
+          "find_ms": 15.2969,
+          "total_ms": 37.7836,
+          "batch_ms": 37.7836
+        },
+        {
+          "insert_ms": 21.2418,
+          "find_ms": 19.6505,
+          "total_ms": 40.8923,
+          "batch_ms": 40.8923
+        },
+        {
+          "insert_ms": 23.9734,
+          "find_ms": 17.3556,
+          "total_ms": 41.329,
+          "batch_ms": 41.329
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 8000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 108.994,
+          "find_ms": 23.7089,
+          "total_ms": 132.7029,
+          "batch_ms": 132.7029
+        },
+        {
+          "insert_ms": 122.7027,
+          "find_ms": 19.3075,
+          "total_ms": 142.0102,
+          "batch_ms": 142.0102
+        },
+        {
+          "insert_ms": 117.1304,
+          "find_ms": 15.4946,
+          "total_ms": 132.625,
+          "batch_ms": 132.625
+        },
+        {
+          "insert_ms": 98.5045,
+          "find_ms": 17.8469,
+          "total_ms": 116.3514,
+          "batch_ms": 116.3514
+        },
+        {
+          "insert_ms": 94.3165,
+          "find_ms": 16.0526,
+          "total_ms": 110.3691,
+          "batch_ms": 110.3691
+        },
+        {
+          "insert_ms": 83.8933,
+          "find_ms": 14.1794,
+          "total_ms": 98.0727,
+          "batch_ms": 98.0727
+        },
+        {
+          "insert_ms": 103.0477,
+          "find_ms": 13.8436,
+          "total_ms": 116.8913,
+          "batch_ms": 116.8913
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 88.5473,
+          "find_ms": 68.9504,
+          "total_ms": 157.4977,
+          "batch_ms": 157.4977
+        },
+        {
+          "insert_ms": 75.701,
+          "find_ms": 55.9118,
+          "total_ms": 131.6128,
+          "batch_ms": 131.6128
+        },
+        {
+          "insert_ms": 78.0072,
+          "find_ms": 51.294,
+          "total_ms": 129.3012,
+          "batch_ms": 129.3012
+        },
+        {
+          "insert_ms": 80.5561,
+          "find_ms": 50.058,
+          "total_ms": 130.6141,
+          "batch_ms": 130.6141
+        },
+        {
+          "insert_ms": 80.1597,
+          "find_ms": 49.1686,
+          "total_ms": 129.3283,
+          "batch_ms": 129.3283
+        },
+        {
+          "insert_ms": 76.6975,
+          "find_ms": 50.7382,
+          "total_ms": 127.4357,
+          "batch_ms": 127.4357
+        },
+        {
+          "insert_ms": 87.7346,
+          "find_ms": 53.589,
+          "total_ms": 141.3236,
+          "batch_ms": 141.3236
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 48.6407,
+          "find_ms": 43.9299,
+          "total_ms": 92.5706,
+          "batch_ms": 92.5706
+        },
+        {
+          "insert_ms": 45.0675,
+          "find_ms": 39.1997,
+          "total_ms": 84.2672,
+          "batch_ms": 84.2672
+        },
+        {
+          "insert_ms": 49.1332,
+          "find_ms": 40.9682,
+          "total_ms": 90.1014,
+          "batch_ms": 90.1014
+        },
+        {
+          "insert_ms": 43.9422,
+          "find_ms": 44.0006,
+          "total_ms": 87.9428,
+          "batch_ms": 87.9428
+        },
+        {
+          "insert_ms": 50.0249,
+          "find_ms": 35.7857,
+          "total_ms": 85.8106,
+          "batch_ms": 85.8106
+        },
+        {
+          "insert_ms": 45.9906,
+          "find_ms": 50.2084,
+          "total_ms": 96.199,
+          "batch_ms": 96.199
+        },
+        {
+          "insert_ms": 48.8775,
+          "find_ms": 49.4579,
+          "total_ms": 98.3354,
+          "batch_ms": 98.3354
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 192.5362,
+          "find_ms": 36.2057,
+          "total_ms": 228.7419,
+          "batch_ms": 228.7419
+        },
+        {
+          "insert_ms": 186.3346,
+          "find_ms": 33.2734,
+          "total_ms": 219.608,
+          "batch_ms": 219.608
+        },
+        {
+          "insert_ms": 204.4151,
+          "find_ms": 44.1083,
+          "total_ms": 248.5234,
+          "batch_ms": 248.5234
+        },
+        {
+          "insert_ms": 214.1918,
+          "find_ms": 36.8694,
+          "total_ms": 251.0612,
+          "batch_ms": 251.0612
+        },
+        {
+          "insert_ms": 195.2214,
+          "find_ms": 29.0129,
+          "total_ms": 224.2343,
+          "batch_ms": 224.2343
+        },
+        {
+          "insert_ms": 186.9352,
+          "find_ms": 31.4798,
+          "total_ms": 218.415,
+          "batch_ms": 218.415
+        },
+        {
+          "insert_ms": 192.7649,
+          "find_ms": 37.39,
+          "total_ms": 230.1549,
+          "batch_ms": 230.1549
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 97.267,
+          "find_ms": 62.1884,
+          "total_ms": 159.4554,
+          "batch_ms": 159.4554
+        },
+        {
+          "insert_ms": 114.4611,
+          "find_ms": 73.1859,
+          "total_ms": 187.647,
+          "batch_ms": 187.647
+        },
+        {
+          "insert_ms": 87.6192,
+          "find_ms": 64.192,
+          "total_ms": 151.8112,
+          "batch_ms": 151.8112
+        },
+        {
+          "insert_ms": 79.6781,
+          "find_ms": 64.6654,
+          "total_ms": 144.3435,
+          "batch_ms": 144.3435
+        },
+        {
+          "insert_ms": 89.4467,
+          "find_ms": 55.1532,
+          "total_ms": 144.5999,
+          "batch_ms": 144.5999
+        },
+        {
+          "insert_ms": 76.5324,
+          "find_ms": 54.1533,
+          "total_ms": 130.6857,
+          "batch_ms": 130.6857
+        },
+        {
+          "insert_ms": 88.7026,
+          "find_ms": 59.0762,
+          "total_ms": 147.7788,
+          "batch_ms": 147.7788
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 16000,
+      "status": "skipped"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 178.1977,
+          "find_ms": 31.9242,
+          "total_ms": 210.1219,
+          "batch_ms": 210.1219
+        },
+        {
+          "insert_ms": 185.7585,
+          "find_ms": 26.1084,
+          "total_ms": 211.8669,
+          "batch_ms": 211.8669
+        },
+        {
+          "insert_ms": 194.8927,
+          "find_ms": 31.1498,
+          "total_ms": 226.0425,
+          "batch_ms": 226.0425
+        },
+        {
+          "insert_ms": 193.6646,
+          "find_ms": 34.4321,
+          "total_ms": 228.0967,
+          "batch_ms": 228.0967
+        },
+        {
+          "insert_ms": 189.2354,
+          "find_ms": 26.5682,
+          "total_ms": 215.8036,
+          "batch_ms": 215.8036
+        },
+        {
+          "insert_ms": 189.1146,
+          "find_ms": 27.1186,
+          "total_ms": 216.2332,
+          "batch_ms": 216.2332
+        },
+        {
+          "insert_ms": 197.8904,
+          "find_ms": 27.2167,
+          "total_ms": 225.1071,
+          "batch_ms": 225.1071
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 16000,
+      "status": "skipped"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 52.5363,
+          "find_ms": 44.4939,
+          "total_ms": 97.0302,
+          "batch_ms": 97.0302
+        },
+        {
+          "insert_ms": 52.0472,
+          "find_ms": 52.8194,
+          "total_ms": 104.8666,
+          "batch_ms": 104.8666
+        },
+        {
+          "insert_ms": 49.7437,
+          "find_ms": 39.2578,
+          "total_ms": 89.0015,
+          "batch_ms": 89.0015
+        },
+        {
+          "insert_ms": 55.3327,
+          "find_ms": 44.6223,
+          "total_ms": 99.955,
+          "batch_ms": 99.955
+        },
+        {
+          "insert_ms": 60.5253,
+          "find_ms": 42.9118,
+          "total_ms": 103.4371,
+          "batch_ms": 103.4371
+        },
+        {
+          "insert_ms": 48.4516,
+          "find_ms": 39.0958,
+          "total_ms": 87.5474,
+          "batch_ms": 87.5474
+        },
+        {
+          "insert_ms": 49.9409,
+          "find_ms": 41.7414,
+          "total_ms": 91.6823,
+          "batch_ms": 91.6823
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 16000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 207.3322,
+          "find_ms": 32.76,
+          "total_ms": 240.0922,
+          "batch_ms": 240.0922
+        },
+        {
+          "insert_ms": 216.9522,
+          "find_ms": 43.7569,
+          "total_ms": 260.7091,
+          "batch_ms": 260.7091
+        },
+        {
+          "insert_ms": 201.8883,
+          "find_ms": 30.4502,
+          "total_ms": 232.3385,
+          "batch_ms": 232.3385
+        },
+        {
+          "insert_ms": 188.9324,
+          "find_ms": 39.213,
+          "total_ms": 228.1454,
+          "batch_ms": 228.1454
+        },
+        {
+          "insert_ms": 205.2598,
+          "find_ms": 45.0792,
+          "total_ms": 250.339,
+          "batch_ms": 250.339
+        },
+        {
+          "insert_ms": 210.2216,
+          "find_ms": 35.8823,
+          "total_ms": 246.1039,
+          "batch_ms": 246.1039
+        },
+        {
+          "insert_ms": 220.4791,
+          "find_ms": 35.4173,
+          "total_ms": 255.8964,
+          "batch_ms": 255.8964
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 172.3093,
+          "find_ms": 107.5507,
+          "total_ms": 279.86,
+          "batch_ms": 279.86
+        },
+        {
+          "insert_ms": 169.0684,
+          "find_ms": 104.0838,
+          "total_ms": 273.1522,
+          "batch_ms": 273.1522
+        },
+        {
+          "insert_ms": 163.7492,
+          "find_ms": 116.2449,
+          "total_ms": 279.9941,
+          "batch_ms": 279.9941
+        },
+        {
+          "insert_ms": 175.8534,
+          "find_ms": 109.0708,
+          "total_ms": 284.9242,
+          "batch_ms": 284.9242
+        },
+        {
+          "insert_ms": 195.0175,
+          "find_ms": 120.0134,
+          "total_ms": 315.0309,
+          "batch_ms": 315.0309
+        },
+        {
+          "insert_ms": 176.0453,
+          "find_ms": 117.9835,
+          "total_ms": 294.0288,
+          "batch_ms": 294.0288
+        },
+        {
+          "insert_ms": 163.2943,
+          "find_ms": 118.1212,
+          "total_ms": 281.4155,
+          "batch_ms": 281.4155
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 124.1518,
+          "find_ms": 111.4778,
+          "total_ms": 235.6296,
+          "batch_ms": 235.6296
+        },
+        {
+          "insert_ms": 121.8498,
+          "find_ms": 95.6677,
+          "total_ms": 217.5175,
+          "batch_ms": 217.5175
+        },
+        {
+          "insert_ms": 121.7157,
+          "find_ms": 96.9237,
+          "total_ms": 218.6394,
+          "batch_ms": 218.6394
+        },
+        {
+          "insert_ms": 124.7893,
+          "find_ms": 97.1557,
+          "total_ms": 221.945,
+          "batch_ms": 221.945
+        },
+        {
+          "insert_ms": 112.629,
+          "find_ms": 95.7197,
+          "total_ms": 208.3487,
+          "batch_ms": 208.3487
+        },
+        {
+          "insert_ms": 110.5598,
+          "find_ms": 106.0099,
+          "total_ms": 216.5697,
+          "batch_ms": 216.5697
+        },
+        {
+          "insert_ms": 119.1266,
+          "find_ms": 93.7539,
+          "total_ms": 212.8805,
+          "batch_ms": 212.8805
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 439.3499,
+          "find_ms": 92.2974,
+          "total_ms": 531.6473,
+          "batch_ms": 531.6473
+        },
+        {
+          "insert_ms": 508.0182,
+          "find_ms": 92.1952,
+          "total_ms": 600.2134,
+          "batch_ms": 600.2134
+        },
+        {
+          "insert_ms": 446.8908,
+          "find_ms": 84.59,
+          "total_ms": 531.4808,
+          "batch_ms": 531.4808
+        },
+        {
+          "insert_ms": 481.0867,
+          "find_ms": 82.0992,
+          "total_ms": 563.1859,
+          "batch_ms": 563.1859
+        },
+        {
+          "insert_ms": 466.7658,
+          "find_ms": 83.7311,
+          "total_ms": 550.4969,
+          "batch_ms": 550.4969
+        },
+        {
+          "insert_ms": 465.9549,
+          "find_ms": 82.5653,
+          "total_ms": 548.5202,
+          "batch_ms": 548.5202
+        },
+        {
+          "insert_ms": 475.0867,
+          "find_ms": 90.6237,
+          "total_ms": 565.7104,
+          "batch_ms": 565.7104
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 182.7365,
+          "find_ms": 116.7235,
+          "total_ms": 299.46,
+          "batch_ms": 299.46
+        },
+        {
+          "insert_ms": 184.9579,
+          "find_ms": 112.4686,
+          "total_ms": 297.4265,
+          "batch_ms": 297.4265
+        },
+        {
+          "insert_ms": 163.5413,
+          "find_ms": 119.8844,
+          "total_ms": 283.4257,
+          "batch_ms": 283.4257
+        },
+        {
+          "insert_ms": 190.4793,
+          "find_ms": 125.8441,
+          "total_ms": 316.3234,
+          "batch_ms": 316.3234
+        },
+        {
+          "insert_ms": 196.6806,
+          "find_ms": 124.1374,
+          "total_ms": 320.818,
+          "batch_ms": 320.818
+        },
+        {
+          "insert_ms": 186.7207,
+          "find_ms": 144.926,
+          "total_ms": 331.6467,
+          "batch_ms": 331.6467
+        },
+        {
+          "insert_ms": 207.454,
+          "find_ms": 112.8173,
+          "total_ms": 320.2713,
+          "batch_ms": 320.2713
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 32000,
+      "status": "skipped"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 401.6464,
+          "find_ms": 60.7119,
+          "total_ms": 462.3583,
+          "batch_ms": 462.3583
+        },
+        {
+          "insert_ms": 459.0422,
+          "find_ms": 74.6086,
+          "total_ms": 533.6508,
+          "batch_ms": 533.6508
+        },
+        {
+          "insert_ms": 461.3679,
+          "find_ms": 70.3749,
+          "total_ms": 531.7428,
+          "batch_ms": 531.7428
+        },
+        {
+          "insert_ms": 456.2754,
+          "find_ms": 66.005,
+          "total_ms": 522.2804,
+          "batch_ms": 522.2804
+        },
+        {
+          "insert_ms": 417.3701,
+          "find_ms": 71.3245,
+          "total_ms": 488.6946,
+          "batch_ms": 488.6946
+        },
+        {
+          "insert_ms": 410.1528,
+          "find_ms": 55.5903,
+          "total_ms": 465.7431,
+          "batch_ms": 465.7431
+        },
+        {
+          "insert_ms": 412.8463,
+          "find_ms": 64.2272,
+          "total_ms": 477.0735,
+          "batch_ms": 477.0735
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 32000,
+      "status": "skipped"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 124.5352,
+          "find_ms": 101.6645,
+          "total_ms": 226.1997,
+          "batch_ms": 226.1997
+        },
+        {
+          "insert_ms": 112.3713,
+          "find_ms": 97.7156,
+          "total_ms": 210.0869,
+          "batch_ms": 210.0869
+        },
+        {
+          "insert_ms": 102.8604,
+          "find_ms": 103.2388,
+          "total_ms": 206.0992,
+          "batch_ms": 206.0992
+        },
+        {
+          "insert_ms": 120.9977,
+          "find_ms": 87.0685,
+          "total_ms": 208.0662,
+          "batch_ms": 208.0662
+        },
+        {
+          "insert_ms": 107.7607,
+          "find_ms": 105.7176,
+          "total_ms": 213.4783,
+          "batch_ms": 213.4783
+        },
+        {
+          "insert_ms": 114.6,
+          "find_ms": 91.3599,
+          "total_ms": 205.9599,
+          "batch_ms": 205.9599
+        },
+        {
+          "insert_ms": 109.047,
+          "find_ms": 87.6363,
+          "total_ms": 196.6833,
+          "batch_ms": 196.6833
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 32000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 434.4656,
+          "find_ms": 82.0667,
+          "total_ms": 516.5323,
+          "batch_ms": 516.5323
+        },
+        {
+          "insert_ms": 442.9958,
+          "find_ms": 74.9449,
+          "total_ms": 517.9407,
+          "batch_ms": 517.9407
+        },
+        {
+          "insert_ms": 469.2487,
+          "find_ms": 96.5329,
+          "total_ms": 565.7816,
+          "batch_ms": 565.7816
+        },
+        {
+          "insert_ms": 536.2557,
+          "find_ms": 84.2509,
+          "total_ms": 620.5066,
+          "batch_ms": 620.5066
+        },
+        {
+          "insert_ms": 512.3542,
+          "find_ms": 84.3635,
+          "total_ms": 596.7177,
+          "batch_ms": 596.7177
+        },
+        {
+          "insert_ms": 452.1338,
+          "find_ms": 84.4078,
+          "total_ms": 536.5416,
+          "batch_ms": 536.5416
+        },
+        {
+          "insert_ms": 442.6176,
+          "find_ms": 77.8243,
+          "total_ms": 520.4419,
+          "batch_ms": 520.4419
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 388.7599,
+          "find_ms": 259.6212,
+          "total_ms": 648.3811,
+          "batch_ms": 648.3811
+        },
+        {
+          "insert_ms": 398.701,
+          "find_ms": 271.1394,
+          "total_ms": 669.8404,
+          "batch_ms": 669.8404
+        },
+        {
+          "insert_ms": 393.2337,
+          "find_ms": 276.0038,
+          "total_ms": 669.2375,
+          "batch_ms": 669.2375
+        },
+        {
+          "insert_ms": 438.5122,
+          "find_ms": 231.4135,
+          "total_ms": 669.9257,
+          "batch_ms": 669.9257
+        },
+        {
+          "insert_ms": 359.5942,
+          "find_ms": 236.7735,
+          "total_ms": 596.3677,
+          "batch_ms": 596.3677
+        },
+        {
+          "insert_ms": 369.8783,
+          "find_ms": 223.5636,
+          "total_ms": 593.4419,
+          "batch_ms": 593.4419
+        },
+        {
+          "insert_ms": 352.2216,
+          "find_ms": 213.0945,
+          "total_ms": 565.3161,
+          "batch_ms": 565.3161
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 241.6611,
+          "find_ms": 213.1456,
+          "total_ms": 454.8067,
+          "batch_ms": 454.8067
+        },
+        {
+          "insert_ms": 244.3682,
+          "find_ms": 217.9523,
+          "total_ms": 462.3205,
+          "batch_ms": 462.3205
+        },
+        {
+          "insert_ms": 260.6762,
+          "find_ms": 233.5194,
+          "total_ms": 494.1956,
+          "batch_ms": 494.1956
+        },
+        {
+          "insert_ms": 273.8994,
+          "find_ms": 228.6018,
+          "total_ms": 502.5012,
+          "batch_ms": 502.5012
+        },
+        {
+          "insert_ms": 273.5352,
+          "find_ms": 213.0472,
+          "total_ms": 486.5824,
+          "batch_ms": 486.5824
+        },
+        {
+          "insert_ms": 247.4074,
+          "find_ms": 217.7541,
+          "total_ms": 465.1615,
+          "batch_ms": 465.1615
+        },
+        {
+          "insert_ms": 267.8403,
+          "find_ms": 213.2451,
+          "total_ms": 481.0854,
+          "batch_ms": 481.0854
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 951.8219,
+          "find_ms": 184.0563,
+          "total_ms": 1135.8782,
+          "batch_ms": 1135.8782
+        },
+        {
+          "insert_ms": 979.8299,
+          "find_ms": 179.1162,
+          "total_ms": 1158.9461,
+          "batch_ms": 1158.9461
+        },
+        {
+          "insert_ms": 960.2572,
+          "find_ms": 187.5512,
+          "total_ms": 1147.8084,
+          "batch_ms": 1147.8084
+        },
+        {
+          "insert_ms": 962.6258,
+          "find_ms": 193.2893,
+          "total_ms": 1155.9151,
+          "batch_ms": 1155.9151
+        },
+        {
+          "insert_ms": 914.2955,
+          "find_ms": 186.73,
+          "total_ms": 1101.0255,
+          "batch_ms": 1101.0255
+        },
+        {
+          "insert_ms": 930.0942,
+          "find_ms": 189.3543,
+          "total_ms": 1119.4485,
+          "batch_ms": 1119.4485
+        },
+        {
+          "insert_ms": 963.6296,
+          "find_ms": 182.1525,
+          "total_ms": 1145.7821,
+          "batch_ms": 1145.7821
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 378.1339,
+          "find_ms": 258.8489,
+          "total_ms": 636.9828,
+          "batch_ms": 636.9828
+        },
+        {
+          "insert_ms": 369.117,
+          "find_ms": 235.4234,
+          "total_ms": 604.5404,
+          "batch_ms": 604.5404
+        },
+        {
+          "insert_ms": 376.1029,
+          "find_ms": 239.7542,
+          "total_ms": 615.8571,
+          "batch_ms": 615.8571
+        },
+        {
+          "insert_ms": 362.7286,
+          "find_ms": 229.225,
+          "total_ms": 591.9536,
+          "batch_ms": 591.9536
+        },
+        {
+          "insert_ms": 361.5282,
+          "find_ms": 248.3429,
+          "total_ms": 609.8711,
+          "batch_ms": 609.8711
+        },
+        {
+          "insert_ms": 355.9716,
+          "find_ms": 245.3506,
+          "total_ms": 601.3222,
+          "batch_ms": 601.3222
+        },
+        {
+          "insert_ms": 374.6035,
+          "find_ms": 254.9995,
+          "total_ms": 629.603,
+          "batch_ms": 629.603
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 64000,
+      "status": "skipped"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 874.1692,
+          "find_ms": 122.4793,
+          "total_ms": 996.6485,
+          "batch_ms": 996.6485
+        },
+        {
+          "insert_ms": 861.0201,
+          "find_ms": 127.6947,
+          "total_ms": 988.7148,
+          "batch_ms": 988.7148
+        },
+        {
+          "insert_ms": 923.396,
+          "find_ms": 132.705,
+          "total_ms": 1056.101,
+          "batch_ms": 1056.101
+        },
+        {
+          "insert_ms": 859.5098,
+          "find_ms": 128.6094,
+          "total_ms": 988.1192,
+          "batch_ms": 988.1192
+        },
+        {
+          "insert_ms": 891.3557,
+          "find_ms": 138.4364,
+          "total_ms": 1029.7921,
+          "batch_ms": 1029.7921
+        },
+        {
+          "insert_ms": 860.2431,
+          "find_ms": 121.8903,
+          "total_ms": 982.1334,
+          "batch_ms": 982.1334
+        },
+        {
+          "insert_ms": 854.5694,
+          "find_ms": 142.1926,
+          "total_ms": 996.762,
+          "batch_ms": 996.762
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 64000,
+      "status": "skipped"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 262.2417,
+          "find_ms": 227.0598,
+          "total_ms": 489.3015,
+          "batch_ms": 489.3015
+        },
+        {
+          "insert_ms": 255.6309,
+          "find_ms": 218.3117,
+          "total_ms": 473.9426,
+          "batch_ms": 473.9426
+        },
+        {
+          "insert_ms": 264.5381,
+          "find_ms": 233.6492,
+          "total_ms": 498.1873,
+          "batch_ms": 498.1873
+        },
+        {
+          "insert_ms": 258.4506,
+          "find_ms": 233.1468,
+          "total_ms": 491.5974,
+          "batch_ms": 491.5974
+        },
+        {
+          "insert_ms": 264.6666,
+          "find_ms": 244.9879,
+          "total_ms": 509.6545,
+          "batch_ms": 509.6545
+        },
+        {
+          "insert_ms": 261.5115,
+          "find_ms": 235.363,
+          "total_ms": 496.8745,
+          "batch_ms": 496.8745
+        },
+        {
+          "insert_ms": 248.5217,
+          "find_ms": 219.3059,
+          "total_ms": 467.8276,
+          "batch_ms": 467.8276
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 64000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 989.3394,
+          "find_ms": 163.5171,
+          "total_ms": 1152.8565,
+          "batch_ms": 1152.8565
+        },
+        {
+          "insert_ms": 951.1339,
+          "find_ms": 179.8603,
+          "total_ms": 1130.9942,
+          "batch_ms": 1130.9942
+        },
+        {
+          "insert_ms": 1166.91,
+          "find_ms": 260.8512,
+          "total_ms": 1427.7612,
+          "batch_ms": 1427.7612
+        },
+        {
+          "insert_ms": 1063.103,
+          "find_ms": 198.0054,
+          "total_ms": 1261.1084,
+          "batch_ms": 1261.1084
+        },
+        {
+          "insert_ms": 1060.2571,
+          "find_ms": 215.4298,
+          "total_ms": 1275.6869,
+          "batch_ms": 1275.6869
+        },
+        {
+          "insert_ms": 1010.6594,
+          "find_ms": 179.1237,
+          "total_ms": 1189.7831,
+          "batch_ms": 1189.7831
+        },
+        {
+          "insert_ms": 1057.7736,
+          "find_ms": 187.2258,
+          "total_ms": 1244.9994,
+          "batch_ms": 1244.9994
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "hash",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 622.9111,
+          "find_ms": 372.3939,
+          "total_ms": 995.305,
+          "batch_ms": 995.305
+        },
+        {
+          "insert_ms": 674.4839,
+          "find_ms": 367.0311,
+          "total_ms": 1041.515,
+          "batch_ms": 1041.515
+        },
+        {
+          "insert_ms": 641.2428,
+          "find_ms": 358.6797,
+          "total_ms": 999.9225,
+          "batch_ms": 999.9225
+        },
+        {
+          "insert_ms": 654.3451,
+          "find_ms": 379.055,
+          "total_ms": 1033.4001,
+          "batch_ms": 1033.4001
+        },
+        {
+          "insert_ms": 616.062,
+          "find_ms": 377.9638,
+          "total_ms": 994.0258,
+          "batch_ms": 994.0258
+        },
+        {
+          "insert_ms": 641.4532,
+          "find_ms": 362.5687,
+          "total_ms": 1004.0219,
+          "batch_ms": 1004.0219
+        },
+        {
+          "insert_ms": 648.3465,
+          "find_ms": 391.969,
+          "total_ms": 1040.3155,
+          "batch_ms": 1040.3155
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "bst",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 492.3807,
+          "find_ms": 394.3146,
+          "total_ms": 886.6953,
+          "batch_ms": 886.6953
+        },
+        {
+          "insert_ms": 427.238,
+          "find_ms": 406.3862,
+          "total_ms": 833.6242,
+          "batch_ms": 833.6242
+        },
+        {
+          "insert_ms": 429.798,
+          "find_ms": 394.4145,
+          "total_ms": 824.2125,
+          "batch_ms": 824.2125
+        },
+        {
+          "insert_ms": 450.0235,
+          "find_ms": 399.7759,
+          "total_ms": 849.7994,
+          "batch_ms": 849.7994
+        },
+        {
+          "insert_ms": 485.8667,
+          "find_ms": 389.3388,
+          "total_ms": 875.2055,
+          "batch_ms": 875.2055
+        },
+        {
+          "insert_ms": 472.7139,
+          "find_ms": 382.5182,
+          "total_ms": 855.2321,
+          "batch_ms": 855.2321
+        },
+        {
+          "insert_ms": 449.906,
+          "find_ms": 365.0032,
+          "total_ms": 814.9092,
+          "batch_ms": 814.9092
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "random",
+      "implementation": "tree",
+      "n": 100000,
+      "status": "cutoff"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "hash",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 737.8988,
+          "find_ms": 485.1396,
+          "total_ms": 1223.0384,
+          "batch_ms": 1223.0384
+        },
+        {
+          "insert_ms": 657.8107,
+          "find_ms": 403.2363,
+          "total_ms": 1061.047,
+          "batch_ms": 1061.047
+        },
+        {
+          "insert_ms": 693.2072,
+          "find_ms": 396.6775,
+          "total_ms": 1089.8847,
+          "batch_ms": 1089.8847
+        },
+        {
+          "insert_ms": 789.399,
+          "find_ms": 415.9705,
+          "total_ms": 1205.3695,
+          "batch_ms": 1205.3695
+        },
+        {
+          "insert_ms": 624.4296,
+          "find_ms": 370.325,
+          "total_ms": 994.7546,
+          "batch_ms": 994.7546
+        },
+        {
+          "insert_ms": 647.6476,
+          "find_ms": 386.4849,
+          "total_ms": 1034.1325,
+          "batch_ms": 1034.1325
+        },
+        {
+          "insert_ms": 669.7981,
+          "find_ms": 381.5106,
+          "total_ms": 1051.3087,
+          "batch_ms": 1051.3087
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "bst",
+      "n": 100000,
+      "status": "skipped"
+    },
+    {
+      "workload": "sorted",
+      "implementation": "tree",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 1407.8159,
+          "find_ms": 210.4439,
+          "total_ms": 1618.2598,
+          "batch_ms": 1618.2598
+        },
+        {
+          "insert_ms": 1500.7242,
+          "find_ms": 240.4193,
+          "total_ms": 1741.1435,
+          "batch_ms": 1741.1435
+        },
+        {
+          "insert_ms": 1432.1323,
+          "find_ms": 224.7696,
+          "total_ms": 1656.9019,
+          "batch_ms": 1656.9019
+        },
+        {
+          "insert_ms": 1628.5037,
+          "find_ms": 216.0657,
+          "total_ms": 1844.5694,
+          "batch_ms": 1844.5694
+        },
+        {
+          "insert_ms": 1461.7882,
+          "find_ms": 223.1502,
+          "total_ms": 1684.9384,
+          "batch_ms": 1684.9384
+        },
+        {
+          "insert_ms": 1579.1631,
+          "find_ms": 201.3306,
+          "total_ms": 1780.4937,
+          "batch_ms": 1780.4937
+        },
+        {
+          "insert_ms": 1436.5064,
+          "find_ms": 212.4814,
+          "total_ms": 1648.9878,
+          "batch_ms": 1648.9878
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "hash",
+      "n": 100000,
+      "status": "skipped"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "bst",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 444.5462,
+          "find_ms": 372.6374,
+          "total_ms": 817.1836,
+          "batch_ms": 817.1836
+        },
+        {
+          "insert_ms": 404.8101,
+          "find_ms": 380.1529,
+          "total_ms": 784.963,
+          "batch_ms": 784.963
+        },
+        {
+          "insert_ms": 492.2322,
+          "find_ms": 451.7863,
+          "total_ms": 944.0185,
+          "batch_ms": 944.0185
+        },
+        {
+          "insert_ms": 464.4312,
+          "find_ms": 437.3046,
+          "total_ms": 901.7358,
+          "batch_ms": 901.7358
+        },
+        {
+          "insert_ms": 529.8615,
+          "find_ms": 407.7727,
+          "total_ms": 937.6342,
+          "batch_ms": 937.6342
+        },
+        {
+          "insert_ms": 422.4096,
+          "find_ms": 435.4879,
+          "total_ms": 857.8975,
+          "batch_ms": 857.8975
+        },
+        {
+          "insert_ms": 474.4204,
+          "find_ms": 396.4833,
+          "total_ms": 870.9037,
+          "batch_ms": 870.9037
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "workload": "bucket",
+      "implementation": "tree",
+      "n": 100000,
+      "repeats_per_sample": 1,
+      "samples": [
+        {
+          "insert_ms": 1661.8763,
+          "find_ms": 316.6031,
+          "total_ms": 1978.4794,
+          "batch_ms": 1978.4794
+        },
+        {
+          "insert_ms": 1626.4222,
+          "find_ms": 359.5173,
+          "total_ms": 1985.9395,
+          "batch_ms": 1985.9395
+        },
+        {
+          "insert_ms": 1616.6966,
+          "find_ms": 306.9661,
+          "total_ms": 1923.6627,
+          "batch_ms": 1923.6627
+        },
+        {
+          "insert_ms": 1685.9369,
+          "find_ms": 404.5136,
+          "total_ms": 2090.4505,
+          "batch_ms": 2090.4505
+        },
+        {
+          "insert_ms": 1715.7005,
+          "find_ms": 350.6698,
+          "total_ms": 2066.3703,
+          "batch_ms": 2066.3703
+        },
+        {
+          "insert_ms": 1872.3095,
+          "find_ms": 295.1658,
+          "total_ms": 2167.4753,
+          "batch_ms": 2167.4753
+        },
+        {
+          "insert_ms": 1578.5116,
+          "find_ms": 327.905,
+          "total_ms": 1906.4166,
+          "batch_ms": 1906.4166
+        }
+      ],
+      "status": "complete"
+    }
+  ]
+}

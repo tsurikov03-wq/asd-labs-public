@@ -1,0 +1,5 @@
+{
+  "author": "Цуриков Д. В., ИУК6-31",
+  "language": "Python 3.14",
+  "run": "python src/main.py"
+}
